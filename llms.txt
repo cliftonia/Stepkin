@@ -1,0 +1,25 @@
+# Stepkin
+
+> Stepkin is a 90s-style pixel virtual pet app for iPhone and Apple Watch. You feed it, clean up after it, train it and battle, and your real daily steps decide which of 14 original creatures it evolves into.
+
+## What it is
+
+- A virtual pet (digital pet) in the spirit of the keychain pets of the 1990s: a tiny pixel screen, three buttons, and a creature that gets hungry, makes a mess and can die if neglected.
+- It grows by walking. With permission it reads the daily step count from Apple Health; steps fill an evolution bar.
+- Five stages and fourteen original creatures. Care, training and battle wins decide which creature a pet becomes.
+- Real local weather appears on its screen (rain, snow, fog, wind, storms), night follows real daylight, and the moon shows the current phase.
+- It runs on iPhone and on Apple Watch; the watch app works on its own. Each device raises its own pet.
+
+## Facts
+
+- Platforms: iPhone (iOS 26 or later) and Apple Watch (watchOS 26.2 or later).
+- Paid once on the App Store. No subscription, no in-app purchases, no ads.
+- Privacy: no account, no analytics, no tracking. Nothing leaves the device.
+- Steps, weather and notifications are each optional.
+- The app is in English.
+- Made by Clifton Baggerman.
+
+## Pages
+
+- [Stepkin](https://stepkin.app/): what the app is, pictures, a short video, questions and support.
+- [Privacy policy](https://stepkin.app/privacy): what the app reads and where it goes.
