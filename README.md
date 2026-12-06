@@ -23,7 +23,7 @@ carry it through five stages into one of fourteen creatures.
 
 Coming soon to the App Store.
 
-- [Support](https://cliftonia.github.io/Stepkin/)
-- [Privacy policy](https://cliftonia.github.io/Stepkin/privacy)
+- [Support](https://stepkin.app/)
+- [Privacy policy](https://stepkin.app/privacy)
 
 © 2026 Clifton Baggerman. All rights reserved.
